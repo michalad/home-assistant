@@ -5,6 +5,7 @@
 - name: "heatingboilerroom"
   state_topic: "/mqtt-gateway-1/heating-a1/state"
   command_topic: "/mqtt-gateway-1/heating-a1/cmd"
+  availability_topic: "/mqtt-gateway-1/availability"
   optimistic: true
   payload_on: "on"
   payload_off: "off"
@@ -14,6 +15,7 @@
 - name: "heatinggarage"
   state_topic: "/mqtt-gateway-1/heating-a2/state"
   command_topic: "/mqtt-gateway-1/heating-a2/cmd"
+  availability_topic: "/mqtt-gateway-1/availability"
   optimistic: true
   payload_on: "on"
   payload_off: "off"
@@ -23,6 +25,7 @@
 - name: "heatingoffice"
   state_topic: "/mqtt-gateway-1/heating-a3/state"
   command_topic: "/mqtt-gateway-1/heating-a3/cmd"
+  availability_topic: "/mqtt-gateway-1/availability"
   optimistic: true
   payload_on: "on"
   payload_off: "off"
@@ -32,6 +35,7 @@
 - name: "heatinglaundry"
   state_topic: "/mqtt-gateway-1/heating-a4/state"
   command_topic: "/mqtt-gateway-1/heating-a4/cmd"
+  availability_topic: "/mqtt-gateway-1/availability"
   optimistic: true
   payload_on: "on"
   payload_off: "off"
@@ -41,6 +45,7 @@
 - name: "heatingbathroomground"
   state_topic: "/mqtt-gateway-1/heating-a5/state"
   command_topic: "/mqtt-gateway-1/heating-a5/cmd"
+  availability_topic: "/mqtt-gateway-1/availability"
   optimistic: true
   payload_on: "on"
   payload_off: "off"
@@ -50,6 +55,7 @@
 - name: "heatinghallground"
   state_topic: "/mqtt-gateway-1/heating-a6/state"
   command_topic: "/mqtt-gateway-1/heating-a6/cmd"
+  availability_topic: "/mqtt-gateway-1/availability"
   optimistic: true
   payload_on: "on"
   payload_off: "off"
@@ -63,6 +69,7 @@
 - name: "heatingkitchen"
   state_topic: "/mqtt-gateway-1/heating-b1/state"
   command_topic: "/mqtt-gateway-1/heating-b1/cmd"
+  availability_topic: "/mqtt-gateway-1/availability"
   optimistic: true
   payload_on: "on"
   payload_off: "off"
@@ -72,6 +79,7 @@
 - name: "heatinglrwindows"
   state_topic: "/mqtt-gateway-1/heating-b2/state"
   command_topic: "/mqtt-gateway-1/heating-b2/cmd"
+  availability_topic: "/mqtt-gateway-1/availability"
   optimistic: true
   payload_on: "on"
   payload_off: "off"
@@ -81,6 +89,7 @@
 - name: "heatinglrkitchen"
   state_topic: "/mqtt-gateway-1/heating-b3/state"
   command_topic: "/mqtt-gateway-1/heating-b3/cmd"
+  availability_topic: "/mqtt-gateway-1/availability"
   optimistic: true
   payload_on: "on"
   payload_off: "off"
@@ -95,6 +104,7 @@
 - name: "heatingroom1_suzanne"
   state_topic: "/mqtt-gateway-1/heating-c1/state"
   command_topic: "/mqtt-gateway-1/heating-c1/cmd"
+  availability_topic: "/mqtt-gateway-1/availability"
   optimistic: true
   payload_on: "on"
   payload_off: "off"
@@ -104,6 +114,7 @@
 - name: "heatingroom2"
   state_topic: "/mqtt-gateway-1/heating-c2/state"
   command_topic: "/mqtt-gateway-1/heating-c2/cmd"
+  availability_topic: "/mqtt-gateway-1/availability"
   optimistic: true
   payload_on: "on"
   payload_off: "off"
@@ -113,6 +124,7 @@
 - name: "heatingroom3_bedroom"
   state_topic: "/mqtt-gateway-1/heating-c3/state"
   command_topic: "/mqtt-gateway-1/heating-c3/cmd"
+  availability_topic: "/mqtt-gateway-1/availability"
   optimistic: true
   payload_on: "on"
   payload_off: "off"
@@ -122,6 +134,7 @@
 - name: "heatingroom4"
   state_topic: "/mqtt-gateway-1/heating-c4/state"
   command_topic: "/mqtt-gateway-1/heating-c4/cmd"
+  availability_topic: "/mqtt-gateway-1/availability"
   optimistic: true
   payload_on: "on"
   payload_off: "off"
@@ -131,6 +144,7 @@
 - name: "heatingmezzanine"
   state_topic: "/mqtt-gateway-1/heating-c5/state"
   command_topic: "/mqtt-gateway-1/heating-c5/cmd"
+  availability_topic: "/mqtt-gateway-1/availability"
   optimistic: true
   payload_on: "on"
   payload_off: "off"
@@ -140,6 +154,7 @@
 - name: "heatinghallfloor"
   state_topic: "/mqtt-gateway-1/heating-c6/state"
   command_topic: "/mqtt-gateway-1/heating-c6/cmd"
+  availability_topic: "/mqtt-gateway-1/availability"
   optimistic: true
   payload_on: "on"
   payload_off: "off"
@@ -149,6 +164,7 @@
 - name: "heatingbathroomfloor"
   state_topic: "/mqtt-gateway-1/heating-c7/state"
   command_topic: "/mqtt-gateway-1/heating-c7/cmd"
+  availability_topic: "/mqtt-gateway-1/availability"
   optimistic: true
   payload_on: "on"
   payload_off: "off"
